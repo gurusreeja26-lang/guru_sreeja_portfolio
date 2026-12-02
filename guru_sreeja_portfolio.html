@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of G A Guru Sreeja, final-year B.Tech Computer Science student interested in AI and business analysis.">
+<title>G A Guru Sreeja | Portfolio</title>
+<style>
+:root{
+  --bg:#0b1020;--panel:#131b31;--panel2:#18233d;--text:#eef3ff;--muted:#a8b4cf;
+  --accent:#8b7cff;--accent2:#45d6c5;--line:rgba(255,255,255,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 85% 5%,rgba(139,124,255,.18),transparent 28%),radial-gradient(circle at 5% 40%,rgba(69,214,197,.10),transparent 25%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1080px,92%);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--accent2)}
+.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.92rem}
+.navlinks a:hover{color:var(--text)}
+.hero{padding:86px 0 72px;display:grid;grid-template-columns:1.4fr .8fr;gap:42px;align-items:center}
+.eyebrow{color:var(--accent2);font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.04;letter-spacing:-.055em;margin:14px 0 18px}
+.gradient{background:linear-gradient(90deg,#a99fff,#54e0cf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:1.08rem;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:12px 18px;border-radius:12px;font-weight:750;border:1px solid var(--line);display:inline-block}
+.primary{background:linear-gradient(110deg,var(--accent),#5e9dff);border:0;color:white}
+.secondary{background:rgba(255,255,255,.04)}
+.profile-card{background:linear-gradient(145deg,rgba(139,124,255,.20),rgba(69,214,197,.08)),var(--panel);border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:0 24px 70px rgba(0,0,0,.25)}
+.avatar{width:76px;height:76px;border-radius:22px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#0b1020;font-size:1.55rem;font-weight:900;margin-bottom:22px}
+.profile-card h2{margin:0 0 4px;font-size:1.35rem}.profile-card p{color:var(--muted);margin:0}
+.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.stat{background:rgba(4,9,22,.35);border:1px solid var(--line);padding:13px;border-radius:14px}
+.stat strong{display:block;font-size:1.2rem}.stat small{color:var(--muted)}
+section{padding:46px 0}
+.section-head{margin-bottom:22px}.section-head h2{font-size:1.9rem;letter-spacing:-.03em;margin:0}.section-head p{color:var(--muted);margin:5px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:rgba(19,27,49,.88);border:1px solid var(--line);border-radius:20px;padding:22px}
+.card h3{margin:0 0 8px;font-size:1.1rem}.card p{margin:0;color:var(--muted)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.tag{font-size:.82rem;color:#dce5ff;background:rgba(139,124,255,.13);border:1px solid rgba(139,124,255,.25);padding:6px 10px;border-radius:999px}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.skill{padding:17px;border-radius:15px;background:var(--panel);border:1px solid var(--line);font-weight:700}
+.skill span{display:block;color:var(--muted);font-weight:400;font-size:.85rem;margin-top:3px}
+.timeline{display:grid;gap:13px}
+.timeline .card{display:flex;gap:15px;align-items:flex-start}
+.dot{width:11px;height:11px;flex:0 0 11px;border-radius:50%;background:var(--accent2);margin-top:8px;box-shadow:0 0 0 5px rgba(69,214,197,.10)}
+footer{border-top:1px solid var(--line);padding:30px 0 45px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer strong{color:var(--text)}
+.note{font-size:.85rem;color:var(--muted);margin-top:18px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0 38px}.navlinks{gap:12px;font-size:.82rem}.grid{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:430px){.navlinks a:nth-child(2){display:none}.skill-grid{grid-template-columns:1fr 1fr}nav{align-items:flex-start;gap:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="#home">GURU <span>SREEJA.</span></a>
+    <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <main>
+    <header class="hero" id="home">
+      <div>
+        <div class="eyebrow">Aspiring AI & Business Analysis Professional</div>
+        <h1>Hi, I'm <span class="gradient">G A Guru Sreeja.</span></h1>
+        <p class="lead">A final-year Computer Science student exploring how AI, data, and clear problem-solving can make everyday business work smarter. I enjoy learning practical tools and turning information into useful insights.</p>
+        <div class="actions">
+          <a class="btn primary" href="#work">Explore my work ↗</a>
+          <a class="btn secondary" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="avatar">GS</div>
+        <h2>G A Guru Sreeja</h2>
+        <p>B.Tech · Computer Science & Engineering</p>
+        <div class="mini-stats">
+          <div class="stat"><strong>2027</strong><small>Expected graduation</small></div>
+          <div class="stat"><strong>AI + Data</strong><small>Areas of interest</small></div>
+        </div>
+      </aside>
+    </header>
+
+    <section id="about">
+      <div class="section-head"><h2>About me</h2><p>A little about my learning journey.</p></div>
+      <div class="card">
+        <p>I am pursuing my B.Tech in Computer Science and Engineering at <strong>Siddhartha Institute of Science and Technology, Puttur</strong>. I am building my foundation in AI tools, data analysis, and business-focused problem solving. I am looking for opportunities where I can learn, contribute, and grow—especially in AI-related and non-coding roles.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-head"><h2>Skills I'm building</h2><p>Practical foundations and tools I have been learning.</p></div>
+      <div class="skill-grid">
+        <div class="skill">Generative AI<span>Using AI tools for everyday tasks</span></div>
+        <div class="skill">Prompt Engineering<span>Writing clear prompts and evaluating outputs</span></div>
+        <div class="skill">Microsoft Excel<span>Basic spreadsheet skills</span></div>
+        <div class="skill">Power BI<span>Basic data visualization</span></div>
+        <div class="skill">SQL<span>Basic queries: SELECT, WHERE, AND/OR</span></div>
+        <div class="skill">Python<span>Programming fundamentals</span></div>
+        <div class="skill">Communication<span>Continuously improving</span></div>
+        <div class="skill">Problem Solving<span>Breaking down practical problems</span></div>
+        <div class="skill">Team Coordination<span>College event and games coordination</span></div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="section-head"><h2>Projects & practical work</h2><p>Small exercises and virtual experience work.</p></div>
+      <div class="grid">
+        <article class="card">
+          <h3>Retail Data Visualization — Tata Forage</h3>
+          <p>Completed a virtual job simulation focused on using Power BI to explore retail data and communicate business insights for decision-making.</p>
+          <div class="tags"><span class="tag">Power BI</span><span class="tag">Data Visualization</span><span class="tag">Forage</span></div>
+        </article>
+        <article class="card">
+          <h3>Clothing Shop Sales Analysis</h3>
+          <p>A practice business case: explored possible reasons for declining sales, identified useful data to collect, and suggested practical actions such as reviewing prices, customer feedback, promotions, and social media marketing.</p>
+          <div class="tags"><span class="tag">Business Analysis</span><span class="tag">Problem Solving</span></div>
+        </article>
+        <article class="card">
+          <h3>AI Tool Comparison</h3>
+          <p>Practised comparing responses from ChatGPT and Gemini by reviewing their tone, clarity, and usefulness for a given task.</p>
+          <div class="tags"><span class="tag">Generative AI</span><span class="tag">Evaluation</span></div>
+        </article>
+        <article class="card">
+          <h3>SQL & Excel Practice</h3>
+          <p>Building foundational skills through basic SQL queries and Excel exercises to organise, filter, and understand information.</p>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">Excel</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="section-head"><h2>Education & certificates</h2><p>Academic background and completed learning experiences.</p></div>
+      <div class="timeline">
+        <div class="card"><span class="dot"></span><div><h3>B.Tech — Computer Science & Engineering</h3><p>Siddhartha Institute of Science and Technology, Puttur · Final year · Expected 2027</p></div></div>
+        <div class="card"><span class="dot"></span><div><h3>Intermediate — MPC</h3><p>Narayana Junior College, Hindupur</p></div></div>
+        <div class="card"><span class="dot"></span><div><h3>SSC</h3><p>D V D B S Chinmaya Vidyalaya, Hindupur</p></div></div>
+        <div class="card"><span class="dot"></span><div><h3>Tata Data Visualization — Forage</h3><p>Completed a virtual job simulation involving retail data visualization and business insights.</p></div></div>
+        <div class="card"><span class="dot"></span><div><h3>Introduction to Industry 4.0 and Industrial IoT — NPTEL</h3><p>Completed certificate course.</p></div></div>
+        <div class="card"><span class="dot"></span><div><h3>IBM AI Certificate</h3><p>AI learning certificate.</p></div></div>
+      </div>
+      <p class="note">Please check certificate titles and add certificate links or images before publishing.</p>
+    </section>
+
+    <section id="contact">
+      <div class="section-head"><h2>Let's connect</h2><p>Open to internships, entry-level opportunities, and learning collaborations.</p></div>
+      <div class="card">
+        <h3>Get in touch</h3>
+        <p>Email is the best way to reach me.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:guru sreeja26@gmail.com" onclick="this.href='mailto:guru'+'sreeja26@gmail.com'">Email me ↗</a>
+          <a class="btn secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <p class="note">Email: gurusreeja26@gmail.com · Replace the LinkedIn button URL with your exact profile link.</p>
+      </div>
+    </section>
+  </main>
+  <footer><strong>G A Guru Sreeja</strong><span>Learning • Building • Growing</span><span>© 2026</span></footer>
+</div>
+</body>
+</html>
